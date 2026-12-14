@@ -188,7 +188,7 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 | Étudiant 2 : numéro étudiant      | 005022                                                                                                                                                                          |
 | Étudiant 2 : user Git             | Fitahiana-Solofonirina                                                                                                                                                          |
 | SGBD choisi (MySQL ou PostgreSQL) | SQLite (imposé par le projet Flight fourni et l'énoncé « PHP Flight MVC – SQLite ») ; SQL standard, portable vers MySQL/PostgreSQL moyennant quelques adaptations (voir README) |
-| Lien du dépôt Git                 |                                                                                                                                                                                 |
+| Lien du dépôt Git                 |        https://github.com/wero949/ETU005022_ETU004730.git                                                                                                                                                                         |
 | Date de dernière mise à jour      | 2026-12-14                                                                                                                                                                      |
 
 ## Avancement global
